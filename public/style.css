@@ -255,3 +255,38 @@ ul#files.view-details li.header {
     text-indent: 41px;
   }
 }
+
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #1c1c1c;
+    color: #ccc;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3 {
+    color: #eee;
+  }
+
+  h3 {
+    border-bottom-color: #333;
+  }
+
+  a {
+    color: #ccc;
+  }
+
+  a:hover,
+  ul li:hover {
+    color: #fff;
+  }
+
+  #search {
+    background: #2a2a2a;
+    color: #eee;
+  }
+
+  ul#files li:nth-child(odd) {
+    background: #262626;
+  }
+}
